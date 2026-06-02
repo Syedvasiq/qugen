@@ -1,6 +1,10 @@
 import Navbar from "./components/Navbar";
 import Image from "next/image";
 import ServicesSlider from "./components/ServicesSlider";
+import Perspectives from "./components/Perspectives";
+import SharedJourney from "./components/SharedJourney";
+import Events from "./components/Events";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
@@ -195,7 +199,7 @@ export default function Home() {
       {/* ── Innovating for the world section ── */}
       <section className="innovating-section">
         <Image
-          src="/pharma-lab.avif"
+          src="https://images.unsplash.com/photo-1581093458791-9f3c3900df7b?q=80&w=2070"
           alt="QUGEN pharmaceutical laboratory"
           fill
           style={{ objectFit: "cover", objectPosition: "center" }}
@@ -332,6 +336,18 @@ export default function Home() {
       </section>
       {/* ── Services Slider section ── */}
       <ServicesSlider />
+
+      {/* ── Perspectives section ── */}
+      <Perspectives />
+
+      {/* ── Shared Journey section ── */}
+      <SharedJourney />
+
+      {/* ── Events section ── */}
+      <Events />
+
+      {/* ── Footer ── */}
+      <Footer />
     </main>
   );
 }
